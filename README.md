@@ -5,7 +5,7 @@
 <p align="center"><img src="https://readme-typing-svg.demolab.com/?font=Space+Mono&amp;weight=700&amp;size=38&amp;duration=2200&amp;pause=900&amp;color=00FFB2&amp;background=101321&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=156&amp;repeat=true&amp;lines=HUNYUAN3D+2+WEBUI%3BPORTABLE+WINDOWS+X64%3BLOCAL+PROFILES+%2B+HOTKEYS" width="100%" alt="Hunyuan3D 2 Webui · Portable Windows x64 · Local profiles and hotkeys" /></p>
 
 <p align="center">
-  <a href="https://gitapp.best/app/hunyuan3d-2-webui"><img src="https://img.shields.io/badge/%E2%86%93%20DOWNLOAD-HUNYUAN3D%202%20WEBUI-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Open the Hunyuan3D 2 Webui download page" /></a>
+  <a href="https://gitapp.shop/app/hunyuan3d-2-webui"><img src="https://img.shields.io/badge/%E2%86%93%20DOWNLOAD-HUNYUAN3D%202%20WEBUI-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Open the Hunyuan3D 2 Webui download page" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/PASSWORD-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Archive password 123" /></a>
 </p>
@@ -48,7 +48,7 @@ The self-contained x64 archive is intended for 64-bit Windows 10 and 11.
 
 ## Installation
 
-1. Visit the [download page](https://gitapp.best/app/hunyuan3d-2-webui).
+1. Visit the [download page](https://gitapp.shop/app/hunyuan3d-2-webui).
 2. Use the setup command shown there, or download the standalone ZIP and extract it to a local folder.
 3. Review `config/settings.json`, then run the application.
 
@@ -75,7 +75,7 @@ The source documents the following default `config/settings.json` profile:
 ```
 
 <p align="center">
-  <a href="https://gitapp.best/app/hunyuan3d-2-webui"><img src="https://img.shields.io/badge/%E2%86%93%20DOWNLOAD-HUNYUAN3D%202%20WEBUI-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Open the Hunyuan3D 2 Webui download page" /></a>
+  <a href="https://gitapp.shop/app/hunyuan3d-2-webui"><img src="https://img.shields.io/badge/%E2%86%93%20DOWNLOAD-HUNYUAN3D%202%20WEBUI-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Open the Hunyuan3D 2 Webui download page" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/PASSWORD-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Archive password 123" /></a>
 </p>
